@@ -10,8 +10,8 @@ function cover(im, fx, fy, z, f) { const s = Math.max(1280 / im.width, 720 / im.
 (async () => {
   await Promise.all([document.fonts.load('800 40px RC'), document.fonts.load('700 40px RC')]);
   const bd = await L('img/badge.png');
-  if (V === 'A') { cover(await L('img/ge_night.jpg'), .5, .4, 2.1, 'brightness(1.25) contrast(1.1) saturate(1.2)'); word('STILL', 60, 300, 200, '#F2EDE3'); word('ON.', 60, 500, 200, '#D63C34'); }
-  if (V === 'B') { cover(await L('img/nara_a.jpg'), .5, .62, 1.25, 'grayscale(1) contrast(1.2)'); const g = x.createLinearGradient(0, 0, 900, 0); g.addColorStop(0, 'rgba(10,9,8,.7)'); g.addColorStop(1, 'rgba(10,9,8,0)'); x.fillStyle = g; x.fillRect(0, 0, 1280, 720);
+  if (V === 'A') { cover(await L('img/ge_night.jpg'), .5, .5, 2.0, 'brightness(1.25) contrast(1.1) saturate(1.2)'); word('STILL', 60, 210, 190, '#F2EDE3'); x.font = '800 190px RC'; word('ON.', 60 + x.measureText('STILL').width + 40, 210, 190, '#D63C34'); }
+  if (V === 'B') { cover(await L('img/nara_a.jpg'), .5, .62, 1.45, 'grayscale(1) contrast(1.2)'); const g = x.createLinearGradient(0, 0, 900, 0); g.addColorStop(0, 'rgba(10,9,8,.7)'); g.addColorStop(1, 'rgba(10,9,8,0)'); x.fillStyle = g; x.fillRect(0, 0, 1280, 720);
     word('32,400 →', 60, 290, 170, '#F2EDE3'); word('2,000.', 60, 480, 200, '#D63C34'); }
   if (V === 'C') { cover(await L('img/qm28b.jpg'), .5, .45, 1.05, 'grayscale(1) contrast(1.15)'); const g = x.createLinearGradient(0, 0, 0, 720); g.addColorStop(0, 'rgba(10,9,8,.0)'); g.addColorStop(.5, 'rgba(10,9,8,.15)'); g.addColorStop(1, 'rgba(10,9,8,.75)'); x.fillStyle = g; x.fillRect(0, 0, 1280, 720);
     word('TV STARTED', 50, 470, 150, '#F2EDE3'); word('HERE.', 50, 600, 150, '#D63C34'); }

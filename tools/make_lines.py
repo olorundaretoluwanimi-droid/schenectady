@@ -50,7 +50,7 @@ L('y1886', 'a09', "Schenectady had been a town of about fifteen thousand. How bi
 L('y1926', 'b01', "Nineteen twenty-six.", "1926")
 L('y1926', 'b02', "By the twenties, the Works was a city inside the city. Hundreds of buildings, its own streets, its own railway, its own power plant.",
   "By the twenties, the Works was a city inside the city.", "Hundreds of buildings, its own streets,", "its own railway, its own power plant.")
-L('y1926', 'b03', "In nineteen twenty, twenty-one thousand, two hundred and twenty-five people worked there.",
+L('y1926', 'b03', "In nineteen twenty, twenty-one thousand two hundred and twenty-five people worked there.",
   "In 1920, 21,225 people worked there.")
 L('y1926', 'b04', "Its most famous mind was Charles Steinmetz, a hunchbacked mathematician who'd fled Germany and turned alternating current into something engineers could calculate.",
   "Its most famous mind was Charles Steinmetz,", "a hunchbacked mathematician who'd fled Germany", "and turned alternating current into something engineers could calculate.")
@@ -200,7 +200,7 @@ L('y2026', 'n09', "And on the twenty-second of June, in its hundredth year, the 
   "And on 22 June, in its hundredth year, the sign came back on.")
 
 # ── sign-off ──
-L('end', 'z01', "It has looked down on thirty-two thousand people, and on two thousand. On the first television play, and on a march to city hall.",
+L('end', 'z01', "It has looked down on thirty-two thousand four hundred people, and on two thousand. On the first television play, and on a march to city hall.",
   "It has looked down on 32,400 people, and on 2,000.", "On the first television play, and on a march to city hall.")
 L('end', 'z02', "Did your family work under that sign, or at ALCO? Which building? Tell us below.",
   "Did your family work under that sign, or at ALCO?", "Which building? Tell us below.")
